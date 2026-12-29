@@ -1,6 +1,9 @@
 # Hi, I'm Irina 👋
 
-I build IDEs at JetBrains: first PyCharm, now Rider. If you've used the new Hot Reload UI in Rider, we've sort of met.
+I've been building IDEs at JetBrains for over six years. If you've used one of these, we've sort of met:
+
+- **Rider**: the new Hot Reload UI, the Continuous Testing tab, and AI that explains why your build broke
+- **PyCharm**: live preview for Django templates, a smarter Python type checker, and AI-written docstrings
 
 <a href="https://github.com/alek-sun/mail-radar">
   <picture>
