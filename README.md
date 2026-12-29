@@ -2,8 +2,8 @@
 
 I've been building IDEs at JetBrains for over six years. If you've used one of these, we've sort of met:
 
-- **Rider**: the new Hot Reload UI, the Continuous Testing tab, and AI that explains why your build broke
-- **PyCharm**: live preview for Django templates, a smarter Python type checker, and AI-written docstrings
+- **Rider**: the new Hot Reload UI, the Continuous Testing tab, the [OpenTelemetry plugin](https://plugins.jetbrains.com/plugin/27488-opentelemetry), and AI that explains why your build broke
+- **PyCharm**: live preview for Django templates, Django in the Endpoints tool window, a smarter Python type checker, and AI-written docstrings
 
 <a href="https://github.com/alek-sun/mail-radar">
   <picture>
