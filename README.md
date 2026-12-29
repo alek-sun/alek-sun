@@ -29,7 +29,7 @@
 </a>
 
 - 🦉 **[Mail Radar](https://github.com/alek-sun/mail-radar)**: picks out the Gmail letters that matter, summarises them and drafts replies with an AI model that runs on your own computer
-- 🏭 **[Agent factory](https://github.com/alek-sun/mail-radar/blob/master/docs/factory/OVERVIEW.en.md)**: a team of Claude Code agents on GitHub Actions that now develops Mail Radar. A PM agent proposes ideas and turns mine into tasks, a developer agent builds them, a QA agent checks interface changes in a browser, and a writer agent updates the docs. I make the decisions, right from Telegram.
+- 🏭 **[Agent factory](https://github.com/alek-sun/mail-radar/blob/master/docs/factory/OVERVIEW.en.md)**: a team of Claude Code agents on GitHub Actions that now develops Mail Radar. A PM agent proposes ideas and turns mine into tasks, a developer agent builds them, a QA agent checks interface changes in a browser, and a writer agent updates the docs. My part: I choose what gets built, approve the plans for larger changes and decide what gets merged, right from Telegram. Nothing is merged until the automated tests pass.
 - ✍️ **[Schrijven A2](https://github.com/alek-sun/dutch-a2-schrijven)**: a writing trainer for the Dutch A2 integration exam, with marks and corrections from Claude
 
 **Open source:** fixes in [Bouncy Castle](https://github.com/bcgit/bc-java/commits?author=alek-sun), the [Pydantic plugin for PyCharm](https://github.com/koxudaxi/pydantic-pycharm-plugin/pull/350) and [Sort the Meet](https://github.com/Elizaveta239/sort-the-meet/pull/1)
